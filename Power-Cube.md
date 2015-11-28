@@ -87,4 +87,4 @@ The power cube is the main power storage unit within Modular FluxFields. The pow
 
 <a name="trivia"></a>
 ### Trivia
- * The power cube used to be a power sphere, also this was scrapped due to (huge) lag issues
+ * The power cube used to be a power sphere, although this was scrapped due to (huge) lag issues
