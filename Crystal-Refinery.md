@@ -104,7 +104,7 @@ Items marked with TBD are to be done. This crafting recipe does not exist yet.
 ### Info
 The crystal refinery is a machine required to produce refined crystals, which (will be) needed to craft several components within Modular FluxFields. Raw crystals are fed into the machine, and after 120 seconds (2400t) (You can, and will probably want to speed this up with speed upgrades), refined crystals are outputted. You can automate this by pumping items in and extracting items out from any side.
 
-The crystal refinery requires power to run. Place an energy cube above it and it will draw power from that.
+The crystal refinery requires power to run. Place a [[<img src="http://i.imgur.com/DHiiufL.png" title="Power Cube Item" height="12"> Power Cube|Power-Cube]] above it and it will draw power from that.
 
 <a name="processing"></a>
 ### Processing
