@@ -1,7 +1,7 @@
 Crystal Refinery
 ================
 
-> The info in this page is up to date with commit 39 `17a726a`, Alpha 2 development
+> The info in this page is up to date as of v1.0-Alpha2 Development [(Commit 38 `87290d4`)](https://github.com/CraftedCart/Modular-FluxFields/commit/87290d4243fbaa131b580a661259a9996ec7aa87)
 
 #### Goto
 [Quick Stats](#quickStats) | 
