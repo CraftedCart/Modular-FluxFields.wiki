@@ -22,11 +22,11 @@ Crystal Refinery
 		<td><img src="http://i.imgur.com/A9oFRGs.png" title="Crystal Refinery"></td>
 	</tr>
 	<tr>
-		<td>Unlocalised name</td>
+		<td>Unlocalised Name</td>
 		<td>mff:crystalRefinery</td>
 	</tr>
 	<tr>
-		<td>Localised name (en_US)</td>
+		<td>Localised Name (en_US)</td>
 		<td>Crystal Refinery</td>
 	</tr>
 	<tr>
