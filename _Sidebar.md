@@ -16,3 +16,10 @@ Navigation
       <li>[[Power Cube|Power-Cube]]</li>
     </ul>
 </details>
+
+<details>
+  <summary>Components</summary>
+    <ul>
+      <li>[[Prism|Prism]]</li>
+    </ul>
+</details>
