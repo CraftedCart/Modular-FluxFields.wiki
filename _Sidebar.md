@@ -9,3 +9,10 @@ Navigation
       <li>[[Crystal Refinery|Crystal-Refinery]]</li>
     </ul>
 </details>
+
+<details>
+  <summary>Power Generation & Management</summary>
+    <ul>
+      <li>[[Power Cube|Power-Cube]]</li>
+    </ul>
+</details>
