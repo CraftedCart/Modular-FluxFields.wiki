@@ -23,7 +23,7 @@ Crystal Refinery
 	</tr>
 	<tr>
 		<td>Unlocalised name</td>
-		<td>tile.mff:crystalRefinery.name</td>
+		<td>mff:crystalRefinery</td>
 	</tr>
 	<tr>
 		<td>Localised name (en_US)</td>
