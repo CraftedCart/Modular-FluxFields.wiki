@@ -54,7 +54,7 @@ Crystal Refinery
 		<td>99.12 FE / t</td>
 	</tr>
 	<tr>
-		<td>Base processing time</td>
+		<td>Base Processing Time</td>
 		<td>120s (2400t)</td>
 	</tr>
 	<tr>
