@@ -25,11 +25,11 @@ Power Cube
 		<td>Item Texture</td>
 		<td><img src="http://i.imgur.com/DHiiufL.png" title="Power Cube Item"></td>
 	<tr>
-		<td>Unlocalised name</td>
+		<td>Unlocalised Name</td>
 		<td>mff:powerCube</td>
 	</tr>
 	<tr>
-		<td>Localised name (en_US)</td>
+		<td>Localised Name (en_US)</td>
 		<td>Power Cube</td>
 	</tr>
 	<tr>
