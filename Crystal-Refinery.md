@@ -130,4 +130,4 @@ The crystal refinery can process the following items.
 ![Gui Screenshot](http://i.imgur.com/uoPfDfg.png)
 The current power status and time remaining until the raw crystal is refined are displayed at the top.  
 Insert raw crystals into the left slot, and refined crystals come out of the right slot.  
-Up to 3 stacks of upgrades may be inserted into the left 3 slots on the GUI.
+Up to 3 stacks of upgrades may be inserted into the right 3 slots on the GUI.
