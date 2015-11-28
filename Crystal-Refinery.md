@@ -43,11 +43,11 @@ Crystal Refinery
 	</tr>
 	<tr>
 		<td>Max Power Storage</td>
-		<td>100000 FE</td>
+		<td>100,000 FE</td>
 	</tr>
 	<tr>
 		<td>Power Draw Rate</td>
-		<td>10000 FE / t</td>
+		<td>10,000 FE / t</td>
 	</tr>
 	<tr>
 		<td>Base Power Usage</td>
