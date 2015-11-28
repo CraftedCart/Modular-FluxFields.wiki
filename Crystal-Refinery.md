@@ -1,7 +1,7 @@
 Crystal Refinery
 ================
 
-> The info in this page is up to date with v1.0-Alpha2 development [(Commit 39: 17a726a)](https://github.com/CraftedCart/Modular-FluxFields/commit/17a726a78c444ce612972b6f4c4ee9c6d6eb568b)
+> The info in this page is up to date with commit 39 `17a726a`, Alpha 2 development
 
 #### Goto
 [Quick Stats](#quickStats) | 
@@ -12,17 +12,55 @@ Crystal Refinery
 
 <a name="quickStats"></a>
 ### Quick Stats
-| Stat                      | Info                                                         |
-|---------------------------|--------------------------------------------------------------|
-| Texture                   | ![Missing texture](http://i.imgur.com/A9oFRGs.png)           |
-| Unlocalised name          | tile.mff:crystalRefinery.name                                |
-| Localised name (en_US)    | Crystal Refinery                                             |
-| Hardness                  | 6                                                            |
-| Harvest Level             | ![Iron Pickaxe](http://i.imgur.com/VWYcWfq.png) Iron Pickaxe |
-| Max Power Storage         | 100000 FE                                                    |
-| Power Draw Rate           | 10000 FE / t                                                 |
-| Base Power Usage          | 99.12 FE / t                                                 |
-| Accepted Upgrades         | <img src="http://i.imgur.com/KNnMW0U.png" width="32"> Speed Upgrade, <img src="http://i.imgur.com/XFKm9L0.png" width="32"> Efficiency Upgrade |
+<table>
+	<tr>
+		<th>Stat</th>
+		<th>Info</th>
+	</tr>
+	<tr>
+		<td>Texture</td>
+		<td><img src="http://i.imgur.com/A9oFRGs.png" title="Crystal Refinery"></td>
+	</tr>
+	<tr>
+		<td>Unlocalised name</td>
+		<td>tile.mff:crystalRefinery.name</td>
+	</tr>
+	<tr>
+		<td>Localised name (en_US)</td>
+		<td>Crystal Refinery</td>
+	</tr>
+	<tr>
+		<td>Hardness</td>
+		<td>6</td>
+	</tr>
+	<tr>
+		<td>Harvest Level</td>
+		<td>
+			<a href="http://minecraft.gamepedia.com/Pickaxe">
+				<img src="http://i.imgur.com/VWYcWfq.png" title="Iron Pickaxe"> Iron Pickaxe
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td>Max Power Storage</td>
+		<td>100000 FE</td>
+	</tr>
+	<tr>
+		<td>Power Draw Rate</td>
+		<td>10000 FE / t</td>
+	</tr>
+	<tr>
+		<td>Base Power Usage</td>
+		<td>99.12 FE / t</td>
+	</tr>
+	<tr>
+		<td>Accepted Upgrades</td>
+		<td>
+			<img src="http://i.imgur.com/KNnMW0U.png" width="32"> Speed Upgrade<br>
+			<img src="http://i.imgur.com/XFKm9L0.png" width="32"> Efficiency Upgrade
+		</td>
+	</tr>
+</table>
 
 <a name="craftingRecipe"></a>
 ### Planned Crafting Recipe
@@ -86,6 +124,6 @@ The crystal refinery can process the following items.
 <a name="gui"></a>
 ### GUI
 ![Gui Screenshot](http://i.imgur.com/uoPfDfg.png)
-The current power status and time remaining until the raw crystal is refined are displayed at the top.  
+The current power status and time remaining until the rew crystal is refined are displayed at the top.  
 Insert raw crystals into the left slot, and refined crystals come out of the right slot.
 Up to 3 stacks of upgrades may be inserted into the left 3 slots on the GUI.
