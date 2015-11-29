@@ -23,3 +23,10 @@ Navigation
       <li>[[Prism|Prism]]</li>
     </ul>
 </details>
+
+<details>
+  <summary>Crystals</summary>
+    <ul>
+      <li>[[Amethyst|Amethyst]]</li>
+    </ul>
+</details>
