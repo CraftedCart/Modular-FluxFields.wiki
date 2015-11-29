@@ -70,13 +70,17 @@ Crystal Refinery
 ### Planned Crafting Recipe
 <table>
 	<tr>
-		<td><img src="http://i.imgur.com/ddSLDMI.png" title="Block of Ruby" width="32"></td>
+		<td><a href="http://minecraft.gamepedia.com/Redstone">
+		<img src="http://i.imgur.com/sbJDDb3.png" title="Stone Slab" width="32">
+		</a></td>
 		
 		<td><a href="http://minecraft.gamepedia.com/Slab">
 		<img src="http://i.imgur.com/NvmMVVx.png" title="Stone Slab" width="32">
 		</a></td>
 		
-		<td><img src="http://i.imgur.com/ddSLDMI.png" title="Block of Ruby" width="32"></td>
+		<td><a href="http://minecraft.gamepedia.com/Redstone">
+		<img src="http://i.imgur.com/sbJDDb3.png" title="Stone Slab" width="32">
+		</a></td>
 	</tr>
 	<tr>
 		<td><img src="http://i.imgur.com/ddSLDMI.png" title="Unpowered Magnet" width="32"></td>
