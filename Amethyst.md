@@ -1,7 +1,7 @@
 Amethyst
 ========
 
-> The info in this page is up to date as of v1.0-Alpha2 Development [(Commit 36 `f201f3`)](https://github.com/CraftedCart/Modular-FluxFields/commit/f201f3a7013deac5d5c475b2573f1e54c9de8a2e)
+> The info in this page is up to date as of v1.0-Alpha2 Development [(Commit 37 `e165596`)](https://github.com/CraftedCart/Modular-FluxFields/commit/e16559693af39e5441facc5c8ae624b497bec8a9)
 
 #### Goto
 [Quick Stats: Amethyst Ore](#quickStatsOre) | 
