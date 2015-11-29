@@ -143,6 +143,6 @@ Amethyst is a crystal which is needed to craft several items within Modular Flux
 	<tr>
 		<td>v1.0-Alpha2<br>
 		<a href="https://github.com/CraftedCart/Modular-FluxFields/commit/e16559693af39e5441facc5c8ae624b497bec8a9">Commit 37 <code>e165596</code></a></td>
-		<td>It now takes 120s (2400t) for the [[<img src="http://i.imgur.com/A9oFRGs.png" height="12"> Crystal Refinery|Crystal-Refinery]] to convert Raw Amethyst into Refined Amethyst</td>
+		<td>It now takes 120s (2400t) for the [[<img src="http://i.imgur.com/A9oFRGs.png" height="12"> Crystal Refinery|Crystal-Refinery]] to convert Raw Amethyst into Refined Amethyst (from 10s (200t))</td>
 	</tr>
 </table>
